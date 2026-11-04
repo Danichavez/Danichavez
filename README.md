@@ -12,7 +12,7 @@
 
 ---
 
-Diseño plataformas de datos cloud para empresas medianas en Chile. Industria financiera regulada (pensiones), 8+ años en producción.
+Diseño plataformas de datos cloud para empresas medianas en Chile. 
 
 ```
 Cloud:      AWS (Glue, Redshift, Step Functions, Lambda, S3, EventBridge)
