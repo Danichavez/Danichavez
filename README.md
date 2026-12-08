@@ -53,7 +53,7 @@ IA:         LangChain · CrewAI · Claude API
 
 ### Consultoría — [arqdata.cl](https://arqdata.cl)
 
-Ayudo a empresas medianas a construir plataformas de datos que funcionan en producción — no en PowerPoint.
+Ayudo a empresas medianas a construir plataformas de datos eficientes.
 
 **Servicios**: Diagnóstico de datos · Plataforma cloud · Governance · FinOps · Analítica · IA Agéntica
 
