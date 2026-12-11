@@ -12,7 +12,7 @@
 
 ---
 
-Diseño plataformas de datos cloud para empresas medianas en Chile. 
+Diseño Data Warehouse y BI para empresas medianas en Chile. Más de 8 años trabajando con datos en producción: arquitectura, bases de datos y pipelines.
 
 ```
 Cloud:      AWS (Glue, Redshift, Step Functions, Lambda, S3, EventBridge)
@@ -27,7 +27,6 @@ IA:         LangChain · CrewAI · Claude API
 
 | Proyecto | Descripción | Impacto |
 |----------|-------------|---------|
-| [portfolio-risk-analytics-pipeline](https://github.com/Danichavez/portfolio-risk-analytics-pipeline) | Pipeline de métricas de riesgo (TE, VaR, Beta) para fondos de pensiones | 4h → 15 min · 1,100 hrs/año ahorradas |
 | [modern-data-platform-elt](https://github.com/Danichavez/modern-data-platform-elt) | Stack ELT moderno: dbt + Airflow + Redshift con CI/CD | Arquitectura de referencia |
 
 ### 🛡️ Data Governance & Compliance
@@ -53,8 +52,8 @@ IA:         LangChain · CrewAI · Claude API
 
 ### Consultoría — [arqdata.cl](https://arqdata.cl)
 
-Ayudo a empresas medianas a construir plataformas de datos eficientes.
+Ayudo a empresas medianas a ordenar sus datos y a tener reportería automática y confiable, conectada a sus sistemas reales.
 
-**Servicios**: Diagnóstico de datos · Plataforma cloud · Governance · FinOps · Analítica · IA Agéntica
+**Servicios**: Data Warehouse (almacén de datos) · BI · Diagnóstico de datos de 2 semanas
 
 📧 [daniela.chavez@arqdata.cl](mailto:daniela.chavez@arqdata.cl)
